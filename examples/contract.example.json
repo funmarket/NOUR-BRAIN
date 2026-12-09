@@ -1,0 +1,15 @@
+{
+  "contractVersion": 1,
+  "id": "EXAMPLE-001",
+  "project": {
+    "name": "synthetic-project",
+    "origin": "github.com/example/synthetic-project"
+  },
+  "scope": {
+    "paths": ["src/**", "test/**", "docs/**"],
+    "branches": ["feat/example-*"],
+    "classes": ["local-write", "vcs-write", "network"]
+  },
+  "requires": ["tests-pass"],
+  "expires": "2099-01-01T00:00:00Z"
+}

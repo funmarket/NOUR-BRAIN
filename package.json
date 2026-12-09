@@ -1,0 +1,14 @@
+{
+  "name": "nour-brain",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NOUR BRAIN: deterministic Guardian core (policy and contract validation, pure evaluator).",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
