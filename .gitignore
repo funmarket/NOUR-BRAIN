@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+
+# Private operational state must never live in this public repository.
+.nour/
+.nour-brain/
+private/
+*.pem
+*.key
+.env
+.env.*
