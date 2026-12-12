@@ -52,3 +52,10 @@ Format: what happened / evidence / lesson / unverified.
 
 ## 11. Per-actor write-once timestamps beat one shared flag
 - Lesson: when two parties each assert a fact, give each their own nullable column. It keeps first-wins, supports a self-only undo and avoids a status-scoped constraint that fights terminal transitions.
+
+## 12. Check for a result field before treating "completed" as "scored"
+- What: a match record had a COMPLETED status but no score column; reusing it as a competition result would have implied outcomes it never stored.
+- Lesson: before reusing a lifecycle object for a new purpose, read its schema for the fact you need. Link to it by reference and give the new fact its own owner.
+
+## 13. Project into a surface; do not duplicate the record
+- Lesson: when a second surface must show an existing record, derive an authorized projection with an explicit visibility rule. Never copy lifecycle, results or permissions, and never make a private record public by default.
