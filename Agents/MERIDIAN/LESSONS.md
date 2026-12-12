@@ -58,4 +58,10 @@ Evidence for each is held privately; the statements below are generalized.
     not match the brief; that evidence changed the recommendations. Mark every claim as source
     or judgment, and say plainly when no external research was done.
 
+22. **Say when a reference source was unreachable.** If a requested external reference cannot be
+    opened, report it as unverified and ask for access or captures; do not describe it from
+    memory or probe for other routes.
+23. **A finished-looking state is not a result.** Before reusing a lifecycle (a "completed" game)
+    for a new purpose, check whether it actually stores the outcome the new purpose needs.
+
 Unverified: how many of these recur across other projects.
