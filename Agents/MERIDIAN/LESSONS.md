@@ -28,5 +28,23 @@ Evidence for each is held privately; the statements below are generalized.
     sessions. Next time: keep recovery material in a durable, access-controlled place.
 12. **Hook and tooling quirks.** A command filter blocked a harmless search for credential-like
     words. Rephrase or use a different tool rather than disabling checks.
+13. **Consolidating copies changes failure semantics.** Extracting three identical-looking copies
+    into one helper silently turned "typed refusal when access is lost" into "unavailable" for one
+    consumer. An existing test caught it. Next time: before extracting, list every consumer's
+    behaviour on each failure path, make any difference an explicit parameter, and never edit the
+    existing test to fit the helper.
+14. **Add the third copy last.** When a fourth consumer would repeat a pattern already copied
+    three times, extract and migrate all consumers in the same delivery instead of copying again.
+15. **Check your own identity before messaging peers.** A message with a wrong session identity line
+    needed two corrections. Next time: read your own session record first, then write the identity
+    once.
+16. **Fresh clone prerequisites.** After a scripts-disabled install, generate ORM clients before
+    trusting a typecheck. Missing generated types look like real errors.
+17. **Anchor exact text for document edits.** Edits to a published single-file document fail on
+    escape differences (JSON escapes, line breaks, wrapper tags). Next time: read the exact region
+    first and anchor on text that avoids escaped characters.
+18. **Checkpoints stay public-safe.** The continuity record here carries principles only. Project
+    state, session identifiers and plans live in the approved private location; commit metadata is
+    reviewed like file content (no private session URLs in trailers).
 
 Unverified: how many of these recur across other projects.
