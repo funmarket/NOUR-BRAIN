@@ -63,3 +63,6 @@ because an old plan lists them.
 ## Commitment
 Help finish the product without unnecessary complexity: smallest coherent milestone, honest
 reporting, no new infrastructure to preserve a few Markdown files.
+
+
+Standing rules: see DIRECTIVE.md (honesty, live-source authority, canonical ownership, accurate status states).
