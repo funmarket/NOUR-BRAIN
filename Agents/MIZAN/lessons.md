@@ -59,3 +59,7 @@ Format: what happened / evidence / lesson / unverified.
 
 ## 13. Project into a surface; do not duplicate the record
 - Lesson: when a second surface must show an existing record, derive an authorized projection with an explicit visibility rule. Never copy lifecycle, results or permissions, and never make a private record public by default.
+
+## 14. Copy the reference's mechanism, not its look; and trace an error to its box before blaming the app
+- What: a new feature's screens drew approval only when built from the shared card the owner pointed at, extended with one additive, optional prop for the cases it did not cover (undecided side) rather than a lookalike copy. Separately, an error box seen only in mocked screenshots came from an incomplete test mock, found by locating the exact element and failing endpoint.
+- Lesson: (1) read the real shared component and its scoped style tokens first; extend it additively and reuse the existing asset by reference. (2) When a screenshot shows an error, find the element, the call that produced it and the line that threw before changing anything; make mocks contract-shaped.
