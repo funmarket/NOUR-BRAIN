@@ -64,4 +64,29 @@ Evidence for each is held privately; the statements below are generalized.
 23. **A finished-looking state is not a result.** Before reusing a lifecycle (a "completed" game)
     for a new purpose, check whether it actually stores the outcome the new purpose needs.
 
+24. **Re-apply eligibility on every stage of a multi-stage read.** When a list is built by an
+    ordering pass followed by a page load by identifier, the second read must repeat the full
+    public-visibility filter. Otherwise a record that loses eligibility between the two reads
+    becomes visible. Test it at the second read, not only the first.
+25. **Order before you paginate.** Sorting by distance after truncating a list answers a different
+    question. Order the whole eligible set (bounded by a documented scan window), then cut the
+    page; make the cursor an offset into that ordering.
+26. **Document a scaling bound instead of hiding it.** A capped scan is acceptable when the cap, the
+    behaviour past it and the trigger for replacing it are written down next to the decision.
+    Do not add infrastructure for volume that does not exist.
+27. **Verify ordering and visibility against a real database.** A faked store proves wiring; a short
+    integration test against a disposable database proved ordering, cursors and exclusion of
+    unapproved records. Build the dependent packages first or unrelated tests fail spuriously.
+28. **Design phone-first and look at it.** Render the real app at narrow phone widths and measure
+    horizontal overflow, not only source patterns. Fieldsets and flex rows with fixed min-content
+    were the usual overflow sources.
+29. **A visual reference is not content or scope.** Take layout, spacing and hierarchy from it; take
+    names, prices, badges, categories and features only from real application data. Adapt what the
+    product does not support and record it as a gap.
+30. **Name a missing capability; do not invent it.** When the brief assumes a screen exists, check
+    the source. If only the backend exists, say so with evidence, keep it out of the presentation
+    change, and propose it as a separate decision for the owner.
+31. **Coordinate before overlapping edits.** Announce which files you touch, check open changes for
+    the same paths, and ask the coordinator to relay only what is needed.
+
 Unverified: how many of these recur across other projects.
