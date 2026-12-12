@@ -10,3 +10,5 @@ Fields a private state record should carry:
 - Held or unauthorized items (explicit list).
 - Other agents involved and how to reach them.
 - Verification boundaries: what is implemented but not deployed, deployed but not physically accepted.
+
+Checkpoint cadence: update the private record after each merged or published milestone; keep this public file a template.

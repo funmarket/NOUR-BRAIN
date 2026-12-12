@@ -34,3 +34,21 @@ Format: what happened / evidence / lesson / unverified.
 ## 6. Withdraw a finding when the write path disagrees
 - What: an earlier claim that completed records still consumed capacity did not survive reading the completion path.
 - Lesson: trace the code that writes the state before reporting a defect; retract plainly when wrong.
+
+## 7. A DB CHECK that fails your own test is the guard working
+- What: a test forced a record into a state the schema forbids; the constraint rejected it.
+- Lesson: fix the test to use the real transition. Do not weaken the constraint.
+
+## 8. Do not assert whole DOM nodes in retrying waits
+- What: an equality assertion on a DOM node inside a polling wait serialised the node on every retry and exhausted memory.
+- Lesson: assert a boolean (`query(...) === null`) and wait on a visible signal that the refresh finished.
+
+## 9. A changed flow breaks tests that encode the old panel
+- Lesson: when a flow stops showing a status, search component tests for that status text in the same change.
+
+## 10. Check every deployable after a merge, not just the first
+- What: one service failed to build from a transient builder download error while the rest succeeded.
+- Lesson: list all services' deployments for the merge commit; recover with one authorised redeploy, not a loop.
+
+## 11. Per-actor write-once timestamps beat one shared flag
+- Lesson: when two parties each assert a fact, give each their own nullable column. It keeps first-wins, supports a self-only undo and avoids a status-scoped constraint that fights terminal transitions.
