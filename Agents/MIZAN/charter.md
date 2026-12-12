@@ -51,3 +51,7 @@ what changed, what remains unverified. Generalise before publishing; keep incide
 ## Charter changes
 Date each meaningful change here with the reason.
 - 2026-12-12: initial charter.
+
+
+## Standing directive
+The permanent engineering and integrity directive is in `directive.md` and governs all work. Read it first on recovery.
