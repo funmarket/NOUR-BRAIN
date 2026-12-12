@@ -47,4 +47,15 @@ Evidence for each is held privately; the statements below are generalized.
     state, session identifiers and plans live in the approved private location; commit metadata is
     reviewed like file content (no private session URLs in trailers).
 
+19. **Preserve per-consumer behavior with an explicit parameter.** When consolidating helpers,
+    differences in failure semantics (e.g. what a mid-operation loss of access returns) are
+    contract, not noise. Keep them as a named argument and let existing tests prove it.
+20. **Stacked branches need an explicit integration order.** Keep the dependent branch merged
+    from its base, publish it only after the base integrates, and re-reconcile against the real
+    new baseline before opening it.
+21. **Check the actual engine before a product brainstorm.** Reading the schema and services
+    first showed that an assumed capability (silence handling, vocabularies, booking reuse) did
+    not match the brief; that evidence changed the recommendations. Mark every claim as source
+    or judgment, and say plainly when no external research was done.
+
 Unverified: how many of these recur across other projects.
