@@ -1,5 +1,3 @@
-# Global-UI-UX
+# Global UI / UX
 
-Apply action-first portrait mobile design, shared tokens, accessible controls and actual rendering checks.
-
-Recover exact current plans, progress, decisions and assignments from the private checkpoint; this is a generic entry point, not live status.
+Start with [design and clean-style review](DESIGN-REVIEW.md), then recover the actual approved private design plan and reference screenshots. This folder governs reusable review methods, not live project status. Preserve canonical theme, existing approved artwork and domain ownership. A public playbook is not a substitute for the current private blueprint.

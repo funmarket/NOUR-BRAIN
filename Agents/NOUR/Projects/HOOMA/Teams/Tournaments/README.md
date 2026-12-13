@@ -1,5 +1,3 @@
-# Teams/Tournaments
+# Teams / Tournaments
 
-Competition UX: read ../../../TEAMS/TOURNAMENTS.md and private master blueprint; preserve bracket, league, matchday and official result authority.
-
-Recover exact current plans, progress, decisions and assignments from the private checkpoint; this is a generic entry point, not live status.
+Read [competition implementation review](IMPLEMENTATION-REVIEW.md), [general competition principles](../../../TEAMS/TOURNAMENTS.md), and the authorized latest private master blueprint and visual references. Preserve existing competition, Team, lineup and result authority. Review the actual candidate, not an old plan. This folder is public methodology; private operational plans, actual assignments, ledgers and screenshots are held separately.
