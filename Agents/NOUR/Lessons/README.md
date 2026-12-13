@@ -1,0 +1,2 @@
+# Continuous lessons
+Execute rather than narrate; never substitute a proposed tree for created files. Verify publication, distinguish source from runtime evidence, preserve clean ownership, avoid repeated input and excessive testing. Capture root cause, evidence, preventive rule and verification boundary in the existing private observation register. Report concrete blockers directly; avoid vague hedging and excuses. Do not claim a complete backup without verifying the actual contents.

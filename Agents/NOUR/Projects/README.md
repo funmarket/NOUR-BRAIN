@@ -1,0 +1,2 @@
+# Project recovery index
+HOOMA and NOUR BRAIN are distinct projects. This index provides generic recovery entry points only. Retrieve detailed plans, live progress, private designs and exact assignments from the latest authorized private checkpoint. Source and runtime must be rechecked for assigned work. Never infer task authority from this index.

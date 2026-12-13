@@ -1,0 +1,2 @@
+# Checkpoint template
+Date and project; source revision and environment; confirmed decisions; reported versus independently verified facts; completed scope and evidence; current task; held work and blockers; owners and dependencies; next authorized action; lessons and superseded evidence. Keep operational details in private storage. Do not make a new parallel ledger.

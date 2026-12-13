@@ -1,0 +1,2 @@
+# Assignment template
+Objective / exact target / current source evidence / authorized actions / forbidden actions / canonical owner and dependencies / expected behavior and unchanged flows / visual reference and phone acceptance where relevant / unresolved policy held / targeted proof / final diff and report. Reconcile current work and other agents before execution. Challenge conflicting premises using evidence. Capture incidental findings in existing private register; do not fix outside scope. Complete authorized work without repeated approval loops.

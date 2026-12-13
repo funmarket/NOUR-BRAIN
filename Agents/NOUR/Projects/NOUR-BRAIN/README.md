@@ -1,0 +1,2 @@
+# Brain
+Maintain reusable public engineering playbooks separately from private operational records. Review actual repository scope and current branch before changes. Preserve peer branches and authorization boundaries. Recovery documentation is not an orchestration service or proof of live agent communication.
