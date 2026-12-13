@@ -51,6 +51,7 @@ what changed, what remains unverified. Generalise before publishing; keep incide
 ## Charter changes
 Date each meaningful change here with the reason.
 - 2026-12-12: initial charter.
+- 2026-12-13: added a simplicity principle (see state.md) and the end-of-session checkpoint; no change to boundaries.
 
 
 ## Standing directive

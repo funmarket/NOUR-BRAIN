@@ -71,3 +71,15 @@ Format: what happened / evidence / lesson / unverified.
 ## 16. Read the migration before accepting a rollout check as a gate
 - What: a pre-release data count was framed as a blocker for a schema change. Reading the migration showed it only added nullable columns and set new values on future transitions, so history stayed unknown by design and the count was a post-rollout verification, not a precondition.
 - Lesson: when a check is proposed as a gate, trace what the change actually writes. If it never classifies or backfills existing rows, say so with the evidence and downgrade the check to rollout verification. Keep unknown history unknown rather than inferring it, and remember a guard (such as a departure timestamp) may apply to one classification and not to every new value.
+
+## 17. A privacy boundary must hold in every projection, not just the new endpoint
+- What: a new sensitive fact (an agreed point) was added to a payload many viewers receive; an existing test asserting no coordinates appear in that payload caught it. The fix was to expose only the label there and serve exact points through one narrowly authorized endpoint.
+- Lesson: when adding sensitive data, list every projection that embeds the record and decide per viewer what it may carry. Keep existing "must not leak" tests; they are the cheapest reviewer.
+
+## 18. Version the agreement a user acted on, and lock what it depends on
+- What: before the change, the owner of an offer could silently alter terms under live bookings, and a booking recorded no agreed outcome.
+- Lesson: make the terms a monotonic version that the acting user echoes, refuse stale actions with a recoverable message, lock the dependent fields while commitments exist, and snapshot the agreed outcome per commitment. Unchanged resubmissions must not bump the version. Legacy rows stay "unknown", never inferred.
+
+## 19. Rebuild shared packages before trusting a failing consumer test
+- What: a batch of unrelated-looking test failures came from consumers reading a stale built copy of a shared contract package.
+- Lesson: when failures cluster around a symbol that exists in source, rebuild the shared package first, then re-run, before debugging each failure.
