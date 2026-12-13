@@ -89,4 +89,54 @@ Evidence for each is held privately; the statements below are generalized.
 31. **Coordinate before overlapping edits.** Announce which files you touch, check open changes for
     the same paths, and ask the coordinator to relay only what is needed.
 
+
+32. **Test what the browser actually serves.** A dev server consumed a prebuilt package, so
+    "after" screenshots showed the old interface. Build the consumed artifact before every visual
+    check and confirm the change is present.
+33. **Give every client cache a lifetime.** A per-product cache that never evicted, retried without
+    limit, fetched everything on every page and kept working after unmount was four defects in one.
+    Key by the identity of the thing cached (the image, not the owner), bound size and retries,
+    fetch lazily when the item nears the viewport, drop entries with their item, and abort pending
+    work on unmount.
+34. **A query's identity includes every input that changes its answer.** "Has a position" is not
+    the same as "this position". Key on the input at a sensible precision, bind every cursor to the
+    query that issued it, and reject pages from a superseded query.
+35. **Suspect the harness before the product.** A location "failure" was a stale emulated timestamp
+    that the app correctly rejected as not fresh; a runtime error came from an invalid fixture.
+    Capture the real stack and compare data to the contract before changing product code.
+36. **Do not patch a shared token locally.** A local override fixed one screen and broke an
+    existing contract test. Record the exact declarations, measured colours and contrast, and send
+    it to the owner of the shared theme.
+37. **Never unmount results for a loading line.** Replacing a list with a status collapsed the page
+    height and triggered scroll-driven chrome. Keep the previous results mounted, mark them busy,
+    and keep them on failure beside a retry.
+38. **Truncation can hide controls.** One-line ellipsis clipped the last inline filter text so the
+    tap landed on the card behind it. After making text interactive, test real taps and let
+    informational lines wrap.
+39. **Layer interactive text above a stretched link.** Make the card actionable through one link
+    overlay; any other control inside must sit above it and be tap-tested.
+40. **Reuse the owning state for a new interaction.** Card taps applied the page's existing filter
+    state through callbacks, using functional updates, instead of a second filtering path or URL
+    state. Components used elsewhere stay unchanged when no callback is supplied.
+41. **Disclose research you could not do.** If a reference cannot be reached, say exactly that,
+    apply established principles, and record the gap; do not report the research as complete.
+42. **Merge append-only logs by keeping both sides.** Conflicts in a shared progress file were two
+    appended sections. Duplicated lines in the result may come from the base; compare before
+    "fixing" them.
+43. **Mergeability moves with the base.** A pull request flipped to conflicted between pushes and CI
+    did not run on the intermediate head. Re-check state before and after each push, merge only an
+    authorized exact head, and report the CI of that head.
+44. **Commit text rules.** Follow the repository's attribution rules; do not put model identifiers in
+    commits. If one slips in, report it and do not rewrite shared history.
+45. **A local test failure needs a baseline.** Three failures under a bare test runner were the same
+    on the unmodified base. Compare to the base before attributing failures to a change.
+46. **Mock verification is not acceptance.** Browser runs against a throwaway mock API prove
+    interaction states and layout. Real provider output, real tiles, physical location and the
+    other host runtime remain separate and must be listed as unverified.
+47. **Simplicity is a requirement.** Ask for the user's intent and the shortest understandable path;
+    reuse authorized information, offer editable defaults, disclose advanced controls
+    progressively, give one clear primary action and recoverable failures, and keep requests and
+    CSS small. Never simplify by removing capability, hiding consequences or deciding
+    consequentially for the user.
+
 Unverified: how many of these recur across other projects.

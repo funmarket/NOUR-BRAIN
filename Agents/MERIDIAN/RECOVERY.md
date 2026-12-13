@@ -28,3 +28,19 @@ changed what.
 ## Checkpoint rule
 After each merged milestone or owner decision, update private `STATE.md` and, if the lesson is
 reusable, generalize it into `LESSONS.md`. Do not record minor actions.
+
+## Restart checklist (concise)
+1. Read `CHARTER.md`, `DIRECTIVE.md`, then the private `STATE.md` (the detailed operational
+   checkpoint lives in the private master-plan artifact, latest dated update section).
+2. Refresh from source, do not trust the checkpoint: the integration branch head, state of every PR
+   named in the checkpoint, and the deployment of the latest merge.
+3. Already complete at the time of this checkpoint (verify, do not redo): the Gear Up listing,
+   media, nearby and filter work; the shared venue-directions work; the explicit-timezone work.
+4. First task on resume: report restored context, then continue only the work the owner has
+   authorized. Multi-stop markers for Ride and anything safety-related remain pending their own
+   authorization; no tracking or background location.
+5. Coordinate with: the coordinator (NOUR), the Ride owner (MIZAN) for the multi-stop contract, the
+   Identity owner for location preference, and the shared-theme owner for the light-theme field
+   defect. Verify live which sessions exist.
+6. Prohibited without owner authorization: merges, hosted migrations, infrastructure, spending,
+   production promotion, tracking, new preview environments.
