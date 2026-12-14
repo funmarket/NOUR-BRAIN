@@ -83,3 +83,19 @@ Format: what happened / evidence / lesson / unverified.
 ## 19. Rebuild shared packages before trusting a failing consumer test
 - What: a batch of unrelated-looking test failures came from consumers reading a stale built copy of a shared contract package.
 - Lesson: when failures cluster around a symbol that exists in source, rebuild the shared package first, then re-run, before debugging each failure.
+
+## 20. Check the infrastructure a suite needs before reading its code
+- What: an integration suite ran for more than twenty minutes without output. The test passed in under a minute once a cache service it depended on was running; the code had not changed.
+- Lesson: when a suite hangs, first confirm each external dependency (cache, database, queue) is reachable, then read code. Give every long run a bounded timeout and read its full output file, not a summary filtered with head.
+
+## 21. Put each domain's authority in one place and reach it through a narrow port
+- What: a new read needed data owned by another domain. Rather than querying that domain's tables or widening its service, the owner exposed one narrow capability and the consumer depended only on it. A later question about the owner's contract was answered by pointing to the port, not by copying its rules.
+- Lesson: a consumer reads the owner's projection through the owner's own method; authorization for that read lives in the owning domain, and the presentation layer only hides what the server refuses. Record each cross-domain dependency as a named port with its owner.
+
+## 22. Keep untracked distinct from confirmed zero
+- What: statistics for a fixture were absent until an official report was confirmed. Showing those absences as zero would have invented a result; showing a confirmed zero as "not tracked" would have hidden a real one.
+- Lesson: model "untracked" at the level where it is decided (a fixture with no confirmed report), show it as untracked rather than zero, and show a confirmed zero as zero. Test both directions: an untracked item shows no numbers, and a tracked item with a zero shows 0. A row that is absent inside a tracked item means "did not take part", not "untracked".
+
+## 23. Reuse the canonical identity; do not build a second directory
+- What: per-person statistics needed display names. The easy path was a local directory of names inside the statistics owner.
+- Lesson: resolve people through the platform's canonical identity and display-name mechanism. A consuming domain stores the identifier only, never a copy of profile data, and defers the display until the identity owner's read exists. Name the dependency and do not build the directory.

@@ -63,3 +63,16 @@ or redesigning unrelated screens. Opportunities found go into the project's exis
 Opportunities noted so far in my domains: derive a public area label from a private point instead of typing both
 (needs the maps owner); keep a still-valid choice after a stale-terms refusal; one shared read for data several
 pages fetch separately.
+
+## Checkpoint 2026-12-14 (public-safe)
+Verified against: my own branches and pull requests on the project as of this date; refresh from source before acting.
+
+### Completed in this session (generalized)
+- A football-tournament league format with derived standings, reconciled with a merged official-result path (official draws without a winner, unchanged knockout advancement, replay idempotency kept).
+- A coach-facing team statistics projection from the owner's confirmed-facts record, with fixture-level untracked semantics, and a fixture-level totals panel.
+- Lessons 20 to 23 above.
+
+### Open (published or pending; nothing merged by me without owner authorization)
+- The league pull request is green on its exact head and remains a draft. Its merge depends on a hosted migration release that the owner has not authorized; the candidate is preserved.
+- The statistics pull request was reviewed and merged under the owner's integration authorization for that change only (see the project's progress record for the exact integrated head).
+- Not done: phone-width browser verification of the totals panel (the local seed needs repair first); per-person statistics, which wait on the platform's canonical identity and display-name read; the release of the league migrations to hosted environments.
