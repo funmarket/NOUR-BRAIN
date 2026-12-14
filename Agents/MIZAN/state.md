@@ -74,5 +74,5 @@ Verified against: my own branches and pull requests on the project as of this da
 
 ### Open (published or pending; nothing merged by me without owner authorization)
 - The league pull request is green on its exact head and remains a draft. Its merge depends on a hosted migration release that the owner has not authorized; the candidate is preserved.
-- The statistics pull request was reviewed and merged under the owner's integration authorization for that change only (see the project's progress record for the exact integrated head).
+- The statistics pull request: integration status is recorded in the project's progress record at the time of its merge decision. Not merged by this checkpoint.
 - Not done: phone-width browser verification of the totals panel (the local seed needs repair first); per-person statistics, which wait on the platform's canonical identity and display-name read; the release of the league migrations to hosted environments.
