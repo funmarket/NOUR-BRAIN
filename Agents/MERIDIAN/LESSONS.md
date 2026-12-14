@@ -160,3 +160,9 @@ Evidence for each is held privately; the statements below are generalized.
     the full gate before pushing. A stale build artifact looked like a code failure; rebuild first.
 
 Unverified: how many of these recur across other projects.
+
+55. **A lock serializes writers; it does not make a pre-lock read safe for losers.** An idempotent
+    replay checked before taking the lock passed for two identical requests. The first completed the
+    parent state, and the waiting request then failed a status guard. Next time: take the owner lock
+    first, run the idempotency check under it, and only then apply status and completion guards. Test
+    it with identical concurrent requests, not only sequential ones.
