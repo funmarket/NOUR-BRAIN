@@ -139,4 +139,24 @@ Evidence for each is held privately; the statements below are generalized.
     CSS small. Never simplify by removing capability, hiding consequences or deciding
     consequentially for the user.
 
+48. **A flag must not strand started work.** A switch meant to stop new starts also blocked completion
+    of work already in progress. Next time: gate the start, never the completion; test a started item
+    with the switch off.
+49. **Refuse before writing.** A forbidden start that wrote a partial state would have needed manual
+    repair. Next time: check the transition rule before the first write, and test that a refused command
+    leaves state unchanged.
+50. **Consumer-owned ports beat foreign reads.** A domain read another domain's table inside its own
+    transaction. Next time: the consumer defines the narrow question, the provider implements it, and
+    composition wiring connects them, with one lock order written on both sides.
+51. **A database constraint is a second reviewer.** A rule the database refused exposed a wrong
+    assumption in code. Next time: test through the real persistence layer, and treat a refused write
+    as evidence about the contract.
+52. **Do not edit an applied migration.** A blocked intermediate state was fixed by adding a new
+    migration. Next time: add a new step, keep the applied one, and record the order.
+53. **Verify a claim against source before it goes into a handoff.** A draft said a value was derived
+    when the code validated it from the client. Next time: grep the exact check before describing it.
+54. **Merge a moved base as a whole.** Foundation moved, the pull request became conflicted, and the
+    conflicts were additive. Next time: keep both sides, then run the typecheck, the focused suites and
+    the full gate before pushing. A stale build artifact looked like a code failure; rebuild first.
+
 Unverified: how many of these recur across other projects.
