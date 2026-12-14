@@ -166,3 +166,26 @@ Unverified: how many of these recur across other projects.
     parent state, and the waiting request then failed a status guard. Next time: take the owner lock
     first, run the idempotency check under it, and only then apply status and completion guards. Test
     it with identical concurrent requests, not only sequential ones.
+
+56. **Check that a requirement's reference exists before building on it.** A rule was described as
+    "frozen at kickoff", but the source had no freeze. Copying the nearest sibling's rule would have
+    invented policy for a domain that had not decided it. Next time: grep for the mechanism the
+    requirement names; if it is absent, record the gap, reference the sibling principle only as a
+    reference, and leave the policy to its owner.
+
+57. **Make a result table append-only from the first migration.** A unique constraint on the owner
+    alone blocks every future correction, because a correction would have to rewrite a row. Next time:
+    key the result by owner and revision, write revision one now, and let a later, authorized
+    correction insert revision n+1. Never rewrite a recorded revision.
+
+58. **Replay integrity compares the whole first result, not its identifier.** A reused reference with
+    a changed sporting fact looked like a replay. Next time: store the payload, compare every field on
+    replay (order-independent for collections), and refuse any mismatch with its own error code. Test
+    the mismatch and the identical replay after the parent state has moved on.
+
+59. **A completion gate needs both halves of a cross-domain outcome.** A confirmed report alone can sit
+    beside a missing stored result, which is a partial state. Next time: the consumer completes only
+    when both the owner's approval and the other domain's stored result exist, and the test covers the
+    partial state explicitly. Migrations that were never applied can be edited in place, but say so;
+    never edit an applied migration. A destructive reset refused for lack of consent is the correct
+    outcome; create a fresh database instead.
