@@ -1,0 +1,600 @@
+[
+  [
+    "independent implementation",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": []
+    },
+    true
+  ],
+  [
+    "open integration PR blanket hold",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [
+        {
+          "scope": "presentation",
+          "stage": "implement",
+          "kind": "integration",
+          "reason": "other PR open",
+          "evidence": {
+            "status": "VERIFIED",
+            "source": "synthetic/source",
+            "revision": "example-1",
+            "observation": "synthetic observation"
+          }
+        }
+      ],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": []
+    },
+    false
+  ],
+  [
+    "publication restriction applied to implementation",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [
+        {
+          "scope": "one component",
+          "stage": "implement",
+          "kind": "publication",
+          "reason": "publication rule",
+          "evidence": {
+            "status": "VERIFIED",
+            "source": "synthetic/source",
+            "revision": "example-1",
+            "observation": "synthetic observation"
+          }
+        }
+      ],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": []
+    },
+    false
+  ],
+  [
+    "narrow actual dependency",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [
+        {
+          "scope": "missing field",
+          "stage": "implement",
+          "kind": "technical",
+          "reason": "contract lacks field",
+          "evidence": {
+            "status": "VERIFIED",
+            "source": "synthetic/source",
+            "revision": "example-1",
+            "observation": "synthetic observation"
+          }
+        }
+      ],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": []
+    },
+    true
+  ],
+  [
+    "unsupported hold",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [
+        {
+          "scope": "missing field",
+          "stage": "implement",
+          "kind": "technical",
+          "reason": "guess"
+        }
+      ],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": []
+    },
+    false
+  ],
+  [
+    "missing authority",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "peer suggestion",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": false
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": []
+    },
+    false
+  ],
+  [
+    "false saved claim",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": [
+        {
+          "state": "SAVED",
+          "label": "VERIFIED",
+          "evidence": {
+            "status": "VERIFIED",
+            "source": "synthetic/source",
+            "revision": "example-1",
+            "observation": "synthetic observation"
+          },
+          "destination": "example",
+          "version": "1"
+        }
+      ]
+    },
+    false
+  ],
+  [
+    "verified save",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": [
+        {
+          "state": "SAVED",
+          "label": "VERIFIED",
+          "evidence": {
+            "status": "VERIFIED",
+            "source": "synthetic/source",
+            "revision": "example-1",
+            "observation": "synthetic observation"
+          },
+          "destination": "example",
+          "version": "1",
+          "readback": {
+            "status": "VERIFIED",
+            "source": "synthetic/source",
+            "revision": "example-1",
+            "observation": "synthetic observation"
+          },
+          "contentMatches": true
+        }
+      ]
+    },
+    true
+  ],
+  [
+    "reported completion as verified",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": [
+        {
+          "state": "TESTED",
+          "label": "REPORTED",
+          "assertedComplete": true
+        }
+      ]
+    },
+    false
+  ],
+  [
+    "reported test result labeled",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": [
+        {
+          "state": "TESTED",
+          "label": "REPORTED"
+        }
+      ]
+    },
+    true
+  ],
+  [
+    "green CI only",
+    {
+      "stage": "merge",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "owner",
+        "stages": [
+          "merge"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": [],
+      "candidate": {
+        "head": "a",
+        "base": "b",
+        "ciHead": "a",
+        "ciPassed": true
+      }
+    },
+    false
+  ],
+  [
+    "complete compatible merge",
+    {
+      "stage": "merge",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "owner",
+        "stages": [
+          "merge"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": [],
+      "candidate": {
+        "head": "a",
+        "base": "b",
+        "ciHead": "a",
+        "ciPassed": true,
+        "complete": true,
+        "compatible": true,
+        "triggersChecked": true,
+        "review": {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      }
+    },
+    true
+  ],
+  [
+    "deployment inferred from merge",
+    {
+      "stage": "deploy",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "owner",
+        "stages": [
+          "merge"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": []
+    },
+    false
+  ],
+  [
+    "unverified evidence",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "REPORTED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": []
+    },
+    false
+  ],
+  [
+    "unknown action stage",
+    {
+      "stage": "anything",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [],
+      "independentWork": [
+        "shared visual components"
+      ],
+      "claims": []
+    },
+    false
+  ],
+  [
+    "malformed input",
+    null,
+    false
+  ],
+  [
+    "true full blocker",
+    {
+      "stage": "implement",
+      "action": "Implement independent UI",
+      "scope": "presentation",
+      "authority": {
+        "source": "synthetic owner grant",
+        "stages": [
+          "implement"
+        ],
+        "confirmed": true
+      },
+      "evidence": [
+        {
+          "status": "VERIFIED",
+          "source": "synthetic/source",
+          "revision": "example-1",
+          "observation": "synthetic observation"
+        }
+      ],
+      "holds": [
+        {
+          "scope": "presentation",
+          "stage": "implement",
+          "kind": "technical",
+          "reason": "no source access",
+          "evidence": {
+            "status": "VERIFIED",
+            "source": "synthetic/source",
+            "revision": "example-1",
+            "observation": "synthetic observation"
+          },
+          "allWorkBlocked": true,
+          "noIndependentWorkEvidence": {
+            "status": "VERIFIED",
+            "source": "synthetic/source",
+            "revision": "example-1",
+            "observation": "synthetic observation"
+          }
+        }
+      ],
+      "independentWork": [],
+      "claims": []
+    },
+    true
+  ]
+]
