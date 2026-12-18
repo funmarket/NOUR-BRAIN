@@ -76,3 +76,30 @@ Verified against: my own branches and pull requests on the project as of this da
 - The league pull request is green on its exact head and remains a draft. Its merge depends on a hosted migration release that the owner has not authorized; the candidate is preserved.
 - The statistics pull request: integration status is recorded in the project's progress record at the time of its merge decision. Not merged by this checkpoint.
 - Not done: phone-width browser verification of the totals panel (the local seed needs repair first); per-person statistics, which wait on the platform's canonical identity and display-name read; the release of the league migrations to hosted environments.
+
+## Checkpoint 2026-12-18 (public-safe)
+Verified against: my own working notes and the project's shared records as of this date; refresh from source before acting.
+
+### Completed since 2026-12-14 (generalized)
+- A competitions and reputation pull request for the tournament stream was merged into the project's integration line
+  with the owner's authorization. Owner confirmed the merge; the item is closed.
+
+### Open (nothing merged by me without owner authorization)
+- The first Ride roadmap milestone branch is frozen with zero edits. No CI runs were observed on its head at the last
+  check. Merge is on hold until CI is observed and the native-language reviews clear. Ownership of this branch was
+  handed to me by a previous engineer on 2026-12-18.
+- Referee assignment panel fix (auto-close on confirmation, focus return, control layout): not started. Ownership is
+  unconfirmed between two engineers; I have not edited it.
+- Drive-related reference documents: treated as non-binding until the owner clears the pending reconciliation step and
+  the owner-decision list.
+
+### Lessons (generalized)
+- I reported a screen as covered when my audit had covered only one control on it. Scope claims must name exactly what
+  was inspected.
+- A handoff addressed to another agent is not mine to take without an explicit owner assignment.
+
+### Restart instructions (refreshed)
+1. Read the project's agent rules and its progress record in the private project, then the governing documents they name.
+2. Re-observe CI on the frozen branch head and the integration line head. Do not trust this file for either.
+3. Do not edit the frozen branch, merge, migrate, change infrastructure, or start the assignment-panel work without the
+   owner's current instruction.
